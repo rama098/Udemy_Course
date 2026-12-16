@@ -1,0 +1,6 @@
+@Udemy_Learns_HostAddress = http://localhost:5049
+
+GET {{Udemy_Learns_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
