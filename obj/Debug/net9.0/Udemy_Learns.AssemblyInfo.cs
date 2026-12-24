@@ -15,7 +15,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Udemy_Learns")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+56b1c11c602456ee8eda1476555f2a3c97ba8bfc")]
 [assembly: System.Reflection.AssemblyProductAttribute("Udemy_Learns")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Udemy_Learns")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -162,3 +162,6 @@ C:\Users\LENOVO\source\repos\Udemy_Learns\bin\Debug\net9.0\runtimes\win\lib\net6
 C:\Users\LENOVO\source\repos\Udemy_Learns\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
 C:\Users\LENOVO\source\repos\Udemy_Learns\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
 C:\Users\LENOVO\source\repos\Udemy_Learns\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\LENOVO\source\repos\Udemy_Learns\obj\Debug\net9.0\Udemy_Learns.sourcelink.json
+C:\Users\LENOVO\source\repos\Udemy_Learns\bin\Debug\net9.0\Microsoft.Bcl.Cryptography.dll
+C:\Users\LENOVO\source\repos\Udemy_Learns\bin\Debug\net9.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
